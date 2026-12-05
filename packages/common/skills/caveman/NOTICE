@@ -1,0 +1,5 @@
+Caveman skill
+Copyright JuliusBrussee (https://github.com/JuliusBrussee/caveman)
+
+Licensed under the Apache License, Version 2.0 (see LICENSE in this folder).
+Trimmed for this tap: removed upstream-repo-specific aliases and hook plumbing.
