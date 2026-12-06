@@ -19,3 +19,4 @@ applyTo: "**/*.go"
 - Merge test B
 - Run `gofmt` and `go vet` before considering any change done.
 - Tests are table-driven where cases share a shape; see the table-tests skill.
+- Upstream v0.1.4 test rule.
