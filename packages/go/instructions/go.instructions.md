@@ -4,6 +4,8 @@ applyTo: "**/*.go"
 
 # Go
 
+- New upstream rule: prefer errors.Join for multi-error returns.
+
 - Return errors, don't panic; wrap with `fmt.Errorf("doing x: %w", err)` only
   when the caller needs the context.
 - Accept interfaces, return structs — and don't declare an interface until a
